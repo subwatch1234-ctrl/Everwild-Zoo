@@ -1,0 +1,479 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: #222;
+  background-color: #f9f7f4;
+  background-image: url(images/treepattern.png);
+  background-size: cover;
+  background-attachment: fixed;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+
+header {
+  background-color: rgba(0, 0, 0, 0.7);
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 10;
+  backdrop-filter: blur(6px);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 48px;
+  color: #fff;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 1.2;
+}
+
+.logo span {
+  color: #7ec850;
+  font-size: 20px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 32px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #7ec850;
+}
+
+
+.animals-hero {
+  text-align: center;
+  padding-top: 120px;
+  padding-bottom: 20px;
+}
+
+.animals-hero h1 {
+  font-size: 48px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #222;
+}
+
+
+.animal-categories, .page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  text-align: center;
+  transition: opacity 0.3s ease;
+}
+
+
+
+.page {
+  display: none;
+  opacity: 0;
+}
+
+.page.active {
+  display: flex;
+  opacity: 1;
+}
+
+.category-box {
+  background-color: rgba(0, 0, 0, 0.05);
+  padding: 48px 32px;
+  width: 300px;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.category {
+  display: block;
+  font-size: 20px;
+  text-decoration: none;
+  color: #222;
+  margin: 16px 0;
+  font-weight: 600;
+  text-transform: lowercase;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.category:hover {
+  color: #7ec850;
+  transform: scale(1.05);
+}
+.mammals, .amphibians, .reptiles {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  max-width: 700px;
+  width: 90%;
+}
+
+.mammals h1, .amphibians h1, .reptiles h1 {
+  font-size: 40px;
+  margin-bottom: 16px;
+  color: #2a7a2e;
+  text-transform: uppercase;
+}
+.section-title {
+  text-align: center;
+  font-size: 48px;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+  color: #2a7a2e;
+}
+
+.animal-cards {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  width: 100%;
+}
+
+.animal-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  max-width: 500px;
+  width: 90%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.animal-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+}
+
+.animal-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.animal-info {
+  padding: 20px;
+  text-align: center;
+}
+
+.animal-info h2 {
+  margin-bottom: 10px;
+  color: #333;
+  font-size: 22px;
+}
+
+.animal-info p {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.amphibians {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  max-width: 900px;
+  width: 90%;
+  margin: 0 auto;
+}
+
+
+.amphibians .section-title {
+  text-align: center;
+  font-size: 48px;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+  color: #1e8361; 
+}
+
+.amphibians .animal-cards {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  width: 100%;
+}
+
+
+.amphibians .animal-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  max-width: 500px;
+  width: 90%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.amphibians .animal-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+}
+
+.amphibians .animal-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-bottom: 4px solid #1e8361; 
+}
+
+
+.amphibians .animal-info {
+  padding: 20px;
+  text-align: center;
+}
+
+.amphibians .animal-info h2 {
+  margin-bottom: 10px;
+  color: #222;
+  font-size: 22px;
+}
+
+.amphibians .animal-info p {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.reptiles {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  max-width: 900px;
+  width: 90%;
+  margin: 0 auto;
+}
+
+
+.reptiles .section-title {
+  text-align: center;
+  font-size: 48px;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+  color: #8aaf3e;
+}
+
+
+.reptiles .animal-cards {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  width: 100%;
+}
+
+
+.reptiles .animal-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  max-width: 500px;
+  width: 90%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.reptiles .animal-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+}
+
+
+.reptiles .animal-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-bottom: 4px solid #8aaf3e; 
+}
+
+
+.reptiles .animal-info {
+  padding: 20px;
+  text-align: center;
+}
+
+.reptiles .animal-info h2 {
+  margin-bottom: 10px;
+  color: #222;
+  font-size: 16px; }
+
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .amphibians {
+    padding: 30px 20px;
+  }
+
+  .amphibians .section-title {
+    font-size: 36px;
+  }
+
+  .amphibians .animal-card {
+    max-width: 100%;
+  }
+}
+
+
+
+.back-btn {
+  background: #2a7a2e;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  font-weight: 500;
+  font-size: 15px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.back-btn:hover {
+  background: #236023;
+  transform: scale(1.05);
+}
+
+
+.footer {
+  background-color: #222;
+  color: #ccc;
+  padding: 48px 24px 16px;
+  text-align: center;
+  margin-top: auto;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: flex-start;
+  gap: 32px;
+  margin-bottom: 32px;
+}
+
+.footer-links ul {
+  list-style: none;
+}
+
+.footer-links a {
+  color: #ccc;
+  text-decoration: none;
+  display: block;
+  margin: 8px 0;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #7ec850;
+}
+
+.footer-info p {
+  margin: 8px 0;
+  color: #bbb;
+}
+
+.footer-logos {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin-bottom: 24px;
+}
+
+.footer-logos img {
+  height: 35px;
+  width: auto;
+  filter: brightness(0) invert(1);
+  opacity: 0.8;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.footer-logos img:hover {
+  transform: scale(1.1);
+  opacity: 1;
+}
+
+.copyright {
+  font-size: 14px;
+  color: #777;
+  border-top: 1px solid #333;
+  padding-top: 16px;
+}
+
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    padding: 16px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 8px;
+  }
+
+  .animals-hero h1 {
+    font-size: 36px;
+  }
+
+  .category-box {
+    width: 80%;
+    padding: 32px 24px;
+  }
+
+  .mammals, .amphibians, .reptiles {
+    padding: 30px 20px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
+}
